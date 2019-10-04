@@ -1,0 +1,1 @@
+Here's how to: update the interactive story for an existing paper.
