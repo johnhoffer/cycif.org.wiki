@@ -63,7 +63,9 @@ On the web, navigate to the page you usually use to view your dataset, but with 
 
 Fill out `{NAME}` with a few words and `{DESCRIPTION}` with a multi-line narrative. You can fill out `{ARROW TEXT}` with a few words to accompany the arrow created with the `{ARROW}` button. You can also select regions in the image with the `{CUSTOM SHAPE}` or `{BOUNDING BOX}` buttons. 
 
-You can click `COPY` to copy what you've written in the language of the configuration file. Here is what it looks like if I just click `COPY` without writing anything and paste this text after `Waypoints` in the `yml` file.
+Below "select a marker group" or "add a data layer", you can select marker groups or data layers to make available to the user at the waypoint. The editor will then show you separate lists below the white dropdown menu. You can use these lists to set one marker group or many data layers to be the defaults for your waypoint.
+
+You should click `COPY` and then paste the snippet after `Waypoints` in the `yml` file. Here is an example of what that should look like:
 
 ```
   Stories:
