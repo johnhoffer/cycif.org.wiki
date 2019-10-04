@@ -56,3 +56,35 @@ Exhibit:
 Right under the `Exhibit` label at the top of the file, you can add an `Audio` path and a matching `Header` text. These will only display on the overview page that accompanies the outline of all stories you configure in the `yml` file. You can add `Footer` text to appear at the bottom of each waypoint in all stories.
 
 ### Stories and Waypoints
+
+On the web, navigate to the page you usually use to view your dataset, but with `?edit` added to the end of the page name. For example: `www.cycif.org/featured-paper/{PAPER}/figures/osd-{DATASET}?edit`. The interface should look similar to the below screenshot.
+
+![](https://i.imgur.com/HeBzNO4.png)
+
+Fill out `{NAME}` with a few words and `{DESCRIPTION}` with a multi-line narrative. You can fill out `{ARROW TEXT}` with a few words to accompany the arrow created with the `{ARROW}` button. You can also select regions in the image with the `{CUSTOM SHAPE}` or `{BOUNDING BOX}` buttons. 
+
+You can click `COPY` to copy what you've written in the language of the configuration file. Here is what it looks like if I just click `COPY` without writing anything and paste this text after `Waypoints` in the `yml` file.
+
+```
+  Stories:
+  - Name: test
+    Waypoints:
+    - Zoom: 0.4988
+      Pan:
+        - 0.6508
+        - 0.5
+      Arrow:
+        - -100
+        - -100
+      ArrowText: ''
+      Polygon: Q
+      Group: Structural Components
+      Description: ''
+      Name: Untitled
+      Overlay:
+        x: -100
+        y: -100
+        width: 1
+        height: 1
+      ActiveMasks: []
+``
