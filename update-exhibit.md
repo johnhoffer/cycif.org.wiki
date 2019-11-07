@@ -83,6 +83,7 @@ The `group` and `mask` must specify subpaths under `root`:
       Path: {mask}
     ...
 ```
+Note: the `Groups` configuration is for a group that renders Channel 1 to red and Channel 2 to blue.
 
 ### Stories and Waypoints
 
