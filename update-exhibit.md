@@ -54,7 +54,7 @@ You need the keys `Images`, `Layout`, `Groups`, and `Masks` to connect your imag
 - Your tiles for segmentation masks must have URLs matching this format:
   - `{root}/{mask}/{level}_{x}_{y}.png`
 
-The path to the pyramid root is included in the fields below:
+The path to the pyramid `root` is included in the fields below:
 ```yaml
   Images:
     - Name: i0
@@ -66,6 +66,26 @@ The path to the pyramid root is included in the fields below:
 ```
 Note: This is for an image of 16384x16000 pixels downsampled at most 4x to a single 1024x1000 tile.
 Note: The viewer assumes the tiles measure 1024x1024 pixels unless specified by `TileSize: [x,y]`.
+
+The `group` and `mask` must specify subpaths under `root`:
+```yaml
+  Groups:
+    - Path: {group}
+      Name: Example Group
+      Colors:
+        - ***
+        - ***
+        ...
+      Channels:
+        - ***
+        - ***
+        ...
+    ...
+  Masks:
+    - Name: Example Mask
+      Path: {mask}
+    ...
+```
 
 ### Stories and Waypoints
 
