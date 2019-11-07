@@ -2,16 +2,19 @@ Here's how to update an existing interactive exhibit.
 
 open `_data/config-{PAPER}/{DATASET}.yml` for a dataset from any paper.
 
-### Basic Structure
+### Image Configuration
 
-The `yml` file should have a basic structure like this:
+A proper configuration file should have this structure:
 
 ```
 Exhibit:
+  Header: ***
+  Footer: ***
+  PixelsPerMicron: ***
   Images:
     - Name: i0
       Description: ***
-      Path: https://s3.amazonaws.com/www.cycif.org/***/***
+      Path: ***
       Width: ***
       Height: ***
       MaxLevel: ***
@@ -29,31 +32,40 @@ Exhibit:
         - ***
         - ***
         ...
+    ...
   Masks:
-    - ***
+    - Name: ***
+      Path: ***
     ...
   Stories:
   - Name: ***
     Waypoints:
-    - Name: ***
-    ...
-  ...
+      - ***
+      ...
 ```
 
-In the above example, *** and ... differ for each dataset.
+You can add a `Header` for the table of contents page. You can add `Footer` text to appear at the bottom of each page. You must set `PixelsPerMicron` in order to have the viewer show a scale-bar.
 
-### Header and Footer
+You need the keys `Images`, `Layout`, `Groups`, and `Masks` to connect your images to the viewer.
 
+- Your tiles for composite marker groups must have URLs matching this format:
+  - `{root}/{group}/{level}_{x}_{y}.jpeg`
+
+- Your tiles for segmentation masks must have URLs matching this format:
+  - `{root}/{mask}/{level}_{x}_{y}.png`
+
+The path to the pyramid root is included in the fields below:
 ```
-Exhibit:
-  Audio: ***
-  Header: |
-    ***
-  Footer: |
-    ***
+  Images:
+    - Name: i0
+      Description: Example Image
+      Path: {root}
+      Width: 16384
+      Height: 16000
+      MaxLevel: 4
 ```
-
-Right under the `Exhibit` label at the top of the file, you can add an `Audio` path and a matching `Header` text. These will only display on the overview page that accompanies the outline of all stories you configure in the `yml` file. You can add `Footer` text to appear at the bottom of each waypoint in all stories.
+Note: This is for an image of 16384x16000 pixels downsampled at most 4x to a single 1024x1000 tile.
+Note: The viewer assumes the tiles measure 1024x1024 pixels unless specified by `TileSize: [x,y]`.
 
 ### Stories and Waypoints
 
