@@ -6,7 +6,7 @@ open `_data/config-{PAPER}/{DATASET}.yml` for a dataset from any paper.
 
 A proper configuration file should have this structure:
 
-```
+```yaml
 Exhibit:
   Header: ***
   Footer: ***
@@ -55,7 +55,7 @@ You need the keys `Images`, `Layout`, `Groups`, and `Masks` to connect your imag
   - `{root}/{mask}/{level}_{x}_{y}.png`
 
 The path to the pyramid root is included in the fields below:
-```
+```yaml
   Images:
     - Name: i0
       Description: Example Image
@@ -79,7 +79,7 @@ Below "select a marker group" or "add a data layer", you can select marker group
 
 You should click `COPY` and then paste the snippet after `Waypoints` in the `yml` file. Here is an example of what that should look like:
 
-```
+```yaml
   Stories:
   - Name: test
     Waypoints:
