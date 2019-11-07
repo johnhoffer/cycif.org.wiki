@@ -73,14 +73,11 @@ The `group` and `mask` must specify subpaths under `root`:
     - Path: {group}
       Name: Example Group
       Colors:
-        - ***
-        - ***
-        ...
+        - FF0000
+        - 0000FF
       Channels:
-        - ***
-        - ***
-        ...
-    ...
+        - Channel 1
+        - Channel 2
   Masks:
     - Name: Example Mask
       Path: {mask}
@@ -103,22 +100,31 @@ You should click `COPY` and then paste the snippet after `Waypoints` in the `yml
   Stories:
   - Name: test
     Waypoints:
-    - Zoom: 0.4988
+    - Zoom: 1.383
       Pan:
-        - 0.6508
-        - 0.5
-      Arrow:
-        - -100
-        - -100
-      ArrowText: ''
+        - 0.6716
+        - 0.3713
+      Arrows:
+        - Point:
+            - -100
+            - -100
+          Text: Arrow
+          HideArrow: false
       Polygon: Q
-      Group: Structural Components
-      Description: ''
-      Name: Untitled
-      Overlay:
-        x: -100
-        y: -100
-        width: 1
-        height: 1
+      Group: Group 1
+      Description: >-
+        Lorem ipsum dolor sit amet, consectetur
+        adipiscing elit, sed do eiusmod tempor
+        incididunt ut labore et dolore magna
+        aliqua.
+      Name: Example Waypoint
+      Overlays:
+        - x: -100
+          y: -100
+          width: 1
+          height: 1
+      Masks:
+        - Cluster 1
+        - Cluster 2
       ActiveMasks: []
 ```
