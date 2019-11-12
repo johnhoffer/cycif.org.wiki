@@ -85,7 +85,7 @@ Note: the `Groups` configuration is for a group that renders Channel 1 to red an
 
 ### Stories and Waypoints
 
-On the web, navigate to the page you usually use to view your dataset, but with `?edit` added to the end of the page name. For example: `www.cycif.org/featured-paper/{PAPER}/figures/osd-{DATASET}?edit`. The interface should look similar to the below screenshot.
+In a web browser, enter your figure's url with `?edit` added to the end of the page name. The interface should look similar to the below screenshot.
 
 ![](https://i.imgur.com/HeBzNO4.png)
 
