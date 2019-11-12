@@ -1,8 +1,4 @@
-Here's how to update an existing interactive exhibit.
-
-open `_data/config-{PAPER}/{FIGURE}.yml` for a dataset from any paper.
-
-### Configure Figure
+Write a yaml file to `_data/config-{PAPER}/{FIGURE}.yml` for a dataset from any paper.
 
 A figure configuration file should have this structure:
 
@@ -46,7 +42,9 @@ Exhibit:
 
 You can add a `Header` for the table of contents page. You can add `Footer` text to appear at the bottom of each page. You must set `PixelsPerMicron` in order to have the viewer show a scale-bar.
 
-You need the keys `Images`, `Layout`, `Groups`, and `Masks` to connect your images to the viewer.
+### Image Pyramids
+
+You need the keys `Images`, `Layout`, and `Groups`. `Masks` are optional.
 
 - Your tiles for composite marker groups must have URLs matching this format:
   - `{root}/{group}/{level}_{x}_{y}.jpeg`
