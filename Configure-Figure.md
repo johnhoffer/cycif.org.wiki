@@ -50,7 +50,7 @@ Exhibit:
 
 You can add a `Header` for the table of contents page. You can add `Footer` text to appear at the bottom of each page. You must set `PixelsPerMicron` in order to have the viewer show a scale-bar.
 
-### Image Pyramids
+# Image Pyramids
 
 You need the keys `Images`, `Layout`, and `Groups`. `Masks` are optional.
 
@@ -91,7 +91,7 @@ The `group` and `mask` must specify subpaths under `root`:
 ```
 Note: the `Groups` configuration is for a group that renders Channel 1 to red and Channel 2 to blue.
 
-### Stories and Waypoints
+# Stories and Waypoints
 
 In a web browser, enter your figure's url with `?edit` added to the end of the page name. The interface should look similar to the below screenshot.
 
