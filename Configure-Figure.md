@@ -2,7 +2,7 @@ Here's how to update an existing interactive exhibit.
 
 open `_data/config-{PAPER}/{FIGURE}.yml` for a dataset from any paper.
 
-### Figure Configuration
+### Configure Figure
 
 A figure configuration file should have this structure:
 
