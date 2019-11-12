@@ -53,13 +53,13 @@ You can add a `Header` for the table of contents page. You can add `Footer` text
 
 # Image Pyramids
 
-- Your tiles for composite marker groups must have URLs matching this format:
+- Your tiles for composite images must have URLs matching this format:
   - `{root}/{group}/{level}_{x}_{y}.jpeg`
 
 - Your tiles for segmentation masks must have URLs matching this format:
   - `{root}/{mask}/{level}_{x}_{y}.png`
 
-The path to the pyramid `root` is included in the fields below:
+Each image `Path` must point to the image's root folder:
 ```yaml
   Images:
     - Name: i0
@@ -72,7 +72,7 @@ The path to the pyramid `root` is included in the fields below:
 Note: This is for an image of 16384x16000 pixels downsampled at most 4x to a single 1024x1000 tile.
 Note: The viewer assumes the tiles measure 1024x1024 pixels unless specified by `TileSize: [x,y]`.
 
-The `group` and `mask` must specify subpaths under `root`:
+Each `group` and `mask` must be a subfolder of `root`:
 ```yaml
   Groups:
     - Path: {group}
@@ -88,7 +88,7 @@ The `group` and `mask` must specify subpaths under `root`:
       Path: {mask}
     ...
 ```
-Note: the `Groups` configuration is for a group that renders Channel 1 to red and Channel 2 to blue.
+Each channel group's configuration should match those used to render the channel group's composite image. In this case, the channel group describes a composite image that renders Channel 1 to red and Channel 2 to blue. The colors are given in hexadecimal `RRGGBB`.
 
 # Stories and Waypoints
 
