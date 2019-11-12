@@ -48,11 +48,10 @@ Exhibit:
       ...
 ```
 
-You can add a `Header` for the table of contents page. You can add `Footer` text to appear at the bottom of each page. You must set `PixelsPerMicron` in order to have the viewer show a scale-bar.
+You can add a `Header` for the table of contents page. You can add `Footer` text to appear at the bottom of each page. You must set `PixelsPerMicron` in order to have the viewer show a scale-bar. You need the keys `Images`, `Layout`, and `Groups` to connect an image pyramid to the viewer. `Masks` and `Stories` are optional.
+
 
 # Image Pyramids
-
-You need the keys `Images`, `Layout`, and `Groups`. `Masks` are optional.
 
 - Your tiles for composite marker groups must have URLs matching this format:
   - `{root}/{group}/{level}_{x}_{y}.jpeg`
