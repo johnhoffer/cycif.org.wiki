@@ -4,7 +4,7 @@ open `_data/config-{PAPER}/{FIGURE}.yml` for a dataset from any paper.
 
 ### Figure Configuration
 
-A configuration file should have this structure:
+A figure configuration file should have this structure:
 
 ```yaml
 Exhibit:
