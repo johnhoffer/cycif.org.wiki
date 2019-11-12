@@ -54,17 +54,17 @@ You can add a `Header` for the table of contents page. You can add `Footer` text
 # Image Pyramids
 
 - Your tiles for composite images must have URLs matching this format:
-  - `{root}/{group}/{level}_{x}_{y}.jpeg`
+  - `{image}/{group}/{level}_{x}_{y}.jpeg`
 
 - Your tiles for segmentation masks must have URLs matching this format:
-  - `{root}/{mask}/{level}_{x}_{y}.png`
+  - `{image}/{mask}/{level}_{x}_{y}.png`
 
 Each image `Path` must point to the image's root folder:
 ```yaml
   Images:
     - Name: i0
       Description: Example Image
-      Path: {root}
+      Path: {image}
       Width: 16384
       Height: 16000
       MaxLevel: 4
@@ -72,7 +72,7 @@ Each image `Path` must point to the image's root folder:
 Note: This is for an image of 16384x16000 pixels downsampled at most 4x to a single 1024x1000 tile.
 Note: The viewer assumes the tiles measure 1024x1024 pixels unless specified by `TileSize: [x,y]`.
 
-Each `group` and `mask` must be a subfolder of `root`:
+Each `group` and `mask` must be a subfolder of `image`:
 ```yaml
   Groups:
     - Path: {group}
