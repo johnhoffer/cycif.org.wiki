@@ -1,4 +1,4 @@
-1. Write a markdown file for a new {PAPER} and {FIGURE}.
+1. Write short markdown file for a new `{PAPER}` and `{FIGURE}`:
 
 ```
 ---
