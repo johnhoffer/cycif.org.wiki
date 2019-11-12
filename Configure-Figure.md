@@ -98,7 +98,7 @@ In a web browser, enter your figure's url with `?edit` added to the end of the p
 
 Fill out `{NAME}` with a few words and `{DESCRIPTION}` with a multi-line narrative. You can fill out `{ARROW TEXT}` with a few words to accompany the arrow created with the `{ARROW}` button. You can also select regions in the image with the `{CUSTOM SHAPE}` or `{BOUNDING BOX}` buttons. 
 
-Below "select a marker group" or "add a data layer", you can select marker groups or data layers to make available to the user at the waypoint. The editor will then show you separate lists below the white dropdown menu. You can use these lists to set one marker group or many data layers to be the defaults for your waypoint.
+Below "select a marker group" or "add a data layer", you can select composite channel groups or segmentation layers to make available to the user at the waypoint. The editor will then show you separate lists below the white dropdown menu. You can use these lists to set one marker group or many data layers to be the defaults for your waypoint.
 
 You should click `COPY` and then paste the snippet after `Waypoints` in the `yml` file. Here is an example of what that should look like:
 
