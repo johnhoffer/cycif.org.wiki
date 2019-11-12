@@ -1,4 +1,4 @@
-Write a yaml file to `_data/config-{PAPER}/{FIGURE}.yml` for a dataset from any paper.
+Write a yaml file to `_data/config-{PAPER}/{FIGURE}.yml` for a figure from any paper.
 
 A figure configuration file should have this structure:
 
