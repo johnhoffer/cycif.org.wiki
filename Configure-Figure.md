@@ -1,6 +1,14 @@
-Write a yaml file to `_data/config-{PAPER}/{FIGURE}.yml` for a figure from any paper.
+1. Write a markdown file for a new {PAPER} and {FIGURE}.
 
-A figure configuration file should have this structure:
+```
+---
+layout: osd-exhibit
+paper: {PAPER}
+figure: {FIGURE}
+---
+```
+
+2. Write a yaml file to `_data/{PAPER}/{FIGURE}.yml`. The file should have this structure:
 
 ```yaml
 Exhibit:
