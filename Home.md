@@ -2,7 +2,7 @@
 - Here's how to: [configure a figure](Configure-Figure) for a new paper.
 - Here's how to run your own instance of the viewer:
 
-In a command-line console, enter the following commands.
+First, install Ruby on [Ubuntu](https://jekyllrb.com/docs/installation/ubuntu/), [Mac](https://jekyllrb.com/docs/installation/macos/#install-ruby), or [Windows](https://rubyinstaller.org/). Then, In a command-line console, enter the following commands.
 ```
 gem install jekyll bundler
 bundle exec jekyll serve
