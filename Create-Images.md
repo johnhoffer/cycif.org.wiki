@@ -3,6 +3,14 @@ In a command-line shell, enter the following commands.
 git clone git@github.com:Yu-AnChen/openslide-python.git
 cd openslide-python
 pip install .
+pip install numpy
+pip install pytiff
+pip install matplotlib
+pip install pyaml
+```
+
+Then
+```
 cd examples/cycif
 ```
 
@@ -16,7 +24,7 @@ Set `input_file_dir` to the directory containing the input tif file.
 
 Set `input_filepaths` to the name of the input tif file.
 
-Execute the image generation script.
+Finally, execute the image generation script.
 ```
 python render_jpeg_using_csv_full_resolution_only_deepzoom.py
 ```
