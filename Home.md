@@ -8,4 +8,4 @@ gem install jekyll bundler
 bundle exec jekyll serve
 ```
 
-Then, open a web browser to `http://localhost:4000`
+Then, open a web browser to [`http://localhost:4000`](http://localhost:4000)
