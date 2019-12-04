@@ -94,9 +94,9 @@ Each channel group's configuration should match those used to render the channel
 
 In a web browser, enter your figure's url with `?edit` added to the end of the page name. The interface should look similar to the below screenshot.
 
-![](https://i.imgur.com/HeBzNO4.png)
+![](https://i.imgur.com/xQiMUCa.png)
 
-Fill out `{NAME}` with a few words and `{DESCRIPTION}` with a multi-line narrative. You can fill out `{ARROW TEXT}` with a few words to accompany the arrow created with the `{ARROW}` button. You can also select regions in the image with the `{CUSTOM SHAPE}` or `{BOUNDING BOX}` buttons. 
+Fill out `name` with a few words and `description` with a multi-line narrative. You can fill out `arrow text` with a few words to accompany the arrow created with the `arrow` button. You can also select regions in the image with the `region` or `rectangle` buttons. 
 
 Below "select a marker group" or "add a data layer", you can select composite channel groups or segmentation layers to make available to the user at the waypoint. The editor will then show you separate lists below the white dropdown menu. You can use these lists to set one marker group or many data layers to be the defaults for your waypoint.
 
