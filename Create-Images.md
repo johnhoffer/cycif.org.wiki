@@ -28,3 +28,5 @@ Finally, execute the image generation script.
 ```
 python render_jpeg_using_csv_full_resolution_only_deepzoom.py
 ```
+
+Then, upload the resulting `rendered` folder contents to your preferred hosting provider (such as AWS S3).
