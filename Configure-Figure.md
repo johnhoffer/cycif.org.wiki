@@ -69,7 +69,6 @@ Each image `Path` must point to the image's root folder:
       Height: 16000
       MaxLevel: 4
 ```
-Note: This is for an image of 16384x16000 pixels downsampled at most 4x to a single 1024x1000 tile.
 Note: The viewer assumes the tiles measure 1024x1024 pixels unless specified by `TileSize: [x,y]`.
 
 Each `group` and `mask` must be a subfolder of `image`:
