@@ -1,6 +1,7 @@
 - Here's how to: [create images](Create-Images) for a new paper.
 - Here's how to: [configure a figure](Configure-Figure) for a new paper.
-- Here's how to run your own instance of the viewer:
+
+#### Here's how to run your own instance of the viewer:
 
 First, install Ruby on [Ubuntu](https://jekyllrb.com/docs/installation/ubuntu/), [Mac](https://jekyllrb.com/docs/installation/macos/#install-ruby), or [Windows](https://rubyinstaller.org/). Then, In a command-line console, enter the following commands.
 ```
