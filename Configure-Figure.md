@@ -71,7 +71,7 @@ Each image `Path` must point to the image's root folder:
 ```
 Note: The viewer assumes the tiles measure 1024x1024 pixels unless specified by `TileSize: [x,y]`.
 
-Each `group` and `mask` must be a subfolder of `image`:
+Each `{group}` and `{mask}` must be a subfolder of `{image}`. The Groups must each specify channels and the corresponding colors used to render the channel group:
 ```yaml
   Groups:
     - Path: {group}
