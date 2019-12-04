@@ -1,1 +1,1 @@
-Here's how to: [update the interactive stories](Configure-Figure) for an existing paper.
+Here's how to: [configure a figure](Configure-Figure) for a new paper.
