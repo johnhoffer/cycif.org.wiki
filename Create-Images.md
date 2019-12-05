@@ -1,4 +1,5 @@
-In a command-line shell, enter the following commands.
+First, [download and install python 3](https://www.anaconda.com/distribution/).
+Then, in a command-line shell, enter the following commands.
 ```
 git clone git@github.com:Yu-AnChen/openslide-python.git
 cd openslide-python
