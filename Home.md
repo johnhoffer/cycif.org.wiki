@@ -1,5 +1,5 @@
-- Here's how to: [create images](Create-Images) for a new paper.
-- Here's how to: [configure a figure](Configure-Figure) for a new paper.
+- Here's how to: [create images](Create-Images) for the viewer.
+- Here's how to: [configure a figure](Configure-Figure) for the viewer.
 
 #### Here's how to run your own instance of the viewer:
 
