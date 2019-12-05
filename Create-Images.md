@@ -7,22 +7,18 @@ pip install numpy
 pip install pytiff
 pip install matplotlib
 pip install pyaml
-```
-
-Then
-```
 cd examples/cycif
 ```
 
 Open `render_jpeg_using_csv_full_resolution_only_deepzoom.py`
 
-Set `num_channels` to the number of channels in the input tiff file.
+- Set `num_channels` to the number of channels in the input tiff file.
 
-Set `csv_path` to point to the location of the input settings file.
+- Set `csv_path` to point to the location of the input settings file.
 
-Set `input_file_dir` to the directory containing the input tiff file.
+- Set `input_file_dir` to the directory containing the input tiff file.
 
-Set `input_filepaths` to the name of the input tiff file.
+- Set `input_filepaths` to the name of the input tiff file.
 
 Finally, execute the image generation script.
 ```
