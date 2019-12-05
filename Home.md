@@ -3,7 +3,7 @@
 
 #### Here's how to run your own instance of the viewer:
 
-First, install Ruby on [Ubuntu](https://jekyllrb.com/docs/installation/ubuntu/), [Mac](https://jekyllrb.com/docs/installation/macos/#install-ruby), or [Windows](https://rubyinstaller.org/). Then, In a command-line console, enter the following commands.
+First, install Ruby on [Mac](https://jekyllrb.com/docs/installation/macos/#install-ruby), [Windows](https://rubyinstaller.org/), or [Ubuntu](https://jekyllrb.com/docs/installation/ubuntu/). Then, In a command-line console, enter the following commands.
 ```
 git clone git@github.com:labsyspharm/cycif.org.git
 cd cycif.org
