@@ -12,7 +12,7 @@ cd examples/cycif
 
 Open `render_jpeg_using_csv_full_resolution_only_deepzoom.py`
 
-- Set `csv_path` to point to the file with the channel group settings.
+- Set `csv_path` to point to the file with the [channel group settings](#channel-group-settings).
 
 - Set `num_channels` to the number of channels in the input tiff file.
 
@@ -26,3 +26,16 @@ python render_jpeg_using_csv_full_resolution_only_deepzoom.py
 ```
 
 Then, upload the resulting `rendered` folder contents to your preferred image hosting provider (such as AWS S3).
+
+### Channel Group Settings
+
+The `csv_path` should point to a csv file of the following format:
+```
+Group,Marker Name,Channel Number,Low,High,Color
+Nuclei,DAPI,0,500,60000,#EEEEEE
+```
+- All rows with a shared `Group` name will be rendered together
+- The `Marker Name` should describe the `Channel Number`
+- In the case of 16-bit input tiff files, 
+    - the Low and High should range between 0 and 65535
+- The `Color` is given in [#RRGGBB format](https://www.webfx.com/web-design/color-picker/FF0000/). 
