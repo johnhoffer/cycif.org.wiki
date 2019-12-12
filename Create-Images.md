@@ -1,3 +1,8 @@
+The image generation script assumes you have:
+- A multi-channel tiff file (can be generated using [ASHLAR](https://github.com/labsyspharm/ashlar))
+- A channel-group settings csv file with the following columns:
+  - `Group,Marker Name,Channel Number,Low,High,Color`
+
 First, [install python 3](https://www.anaconda.com/distribution/). Then, in a command-line shell, enter the following commands.
 ```
 git clone git@github.com:Yu-AnChen/openslide-python.git
