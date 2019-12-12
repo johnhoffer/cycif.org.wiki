@@ -5,7 +5,7 @@
 
 First, install Ruby on [Mac](https://jekyllrb.com/docs/installation/macos/#install-ruby), [Windows](https://rubyinstaller.org/), or [Ubuntu](https://jekyllrb.com/docs/installation/ubuntu/). Then, In a command-line console, enter the following commands.
 ```
-git clone git@github.com:labsyspharm/cycif.org.git
+git clone --single-branch --branch simple git@github.com:johnhoffer/cycif.org.git
 cd cycif.org
 gem install jekyll bundler
 bundle exec jekyll serve
