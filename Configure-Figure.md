@@ -8,6 +8,8 @@ figure: {FIGURE}
 ---
 ```
 
+If you save the markdown file to `cycif.org/index.md`, then the image will display at `localhost:4000`. If you save the markdown file to `cycif.org/data/example.md`, then the image will display at `localhost:4000/data/example`.
+
 2. Write a yaml file to `_data/{PAPER}/{FIGURE}.yml`. The file should have this structure:
 
 ```yaml
