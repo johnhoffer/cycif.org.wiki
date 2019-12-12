@@ -1,7 +1,7 @@
 - Here's how to: [create images](Create-Images) for the viewer.
 - Here's how to: [configure a figure](Configure-Figure) for the viewer.
 
-#### Here's how to run your own instance of the viewer:
+### Here's how to run your own instance of the viewer:
 
 First, install Ruby on [Mac](https://jekyllrb.com/docs/installation/macos/#install-ruby), [Windows](https://rubyinstaller.org/), or [Ubuntu](https://jekyllrb.com/docs/installation/ubuntu/). Then, In a command-line console, enter the following commands.
 ```
