@@ -1,4 +1,4 @@
-- Here's how to: [create images](Create-Images) for the viewer.
+- Here's how to: [create images tiles](Create-Images-Tiles) for the viewer.
 - Here's how to: [configure a figure](Configure-Figure) for the viewer.
 
 ### Here's how to run your own instance of the viewer:
